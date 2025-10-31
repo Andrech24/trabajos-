@@ -1,0 +1,15 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package refactoring_guru.singleton.example.non_thread_safe;
+
+public class DemoSingleThread {
+   public DemoSingleThread() {
+   }
+
+   public static void main(String[] var0) {
+      System.out.println("If you see the same value, then singleton was reused (yay!)\nIf you see different values, then 2 singletons were created (booo!!)\n\nRESULT:\n");
+      Singleton var1 = Singleton.getInstance("FOO");
+      Singleton var2 = Singleton.getInstance("BAR");
+      System.out.println(var1.value);
+      System.out.println(var2.value);
+   }
+}
